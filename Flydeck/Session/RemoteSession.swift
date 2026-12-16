@@ -51,7 +51,7 @@ final class RemoteSession: NSObject, ObservableObject {
 
     // Pictures. Updates arrive on the library's thread, are drawn on `renderQueue` and shown on main.
     // At most one picture is on its way to the screen, so a busy Mac never builds up a queue.
-    private let renderQueue = DispatchQueue(label: "ai.yuv.foldremote.render", qos: .userInteractive)
+    private let renderQueue = DispatchQueue(label: "ai.yuv.flydeck.render", qos: .userInteractive)
     private let renderLock = NSLock()
     private var frames: FrameStore?
     private var pictureOnItsWay = false

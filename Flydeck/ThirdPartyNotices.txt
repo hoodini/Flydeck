@@ -1,4 +1,4 @@
-FoldRemote uses the software below. Each part keeps its own licence.
+Flydeck uses the software below. Each part keeps its own licence.
 
 RoyalVNCKit
 https://github.com/royalapplications/royalvnc

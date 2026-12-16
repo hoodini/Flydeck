@@ -2,7 +2,7 @@ import SwiftUI
 import LocalAuthentication
 
 @main
-struct FoldRemoteApp: App {
+struct FlydeckApp: App {
     @StateObject private var store = MacStore()
     @StateObject private var appLock = AppLock()
     @Environment(\.scenePhase) private var scenePhase
@@ -53,7 +53,7 @@ final class AppLock: ObservableObject {
             return
         }
         isEvaluating = true
-        context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: "Open FoldRemote") { success, _ in
+        context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: "Open Flydeck") { success, _ in
             DispatchQueue.main.async {
                 self.isEvaluating = false
                 if success { self.isLocked = false }
@@ -73,7 +73,7 @@ struct LockedView: View {
                 Image(systemName: "lock.fill").font(.system(size: 32, weight: .light))
             }
             .frame(width: 96, height: 96)
-            Text("FoldRemote is locked").font(.title2.weight(.semibold))
+            Text("Flydeck is locked").font(.title2.weight(.semibold))
             Button("Unlock", action: onUnlock).buttonStyle(NeonPillButtonStyle())
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)

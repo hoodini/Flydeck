@@ -124,14 +124,14 @@ struct MacListView: View {
     }
 
     private var header: some View {
-        (Text("Fold").foregroundStyle(.white) + Text("Remote").foregroundStyle(Neon.gradient))
+        (Text("Fly").foregroundStyle(.white) + Text("deck").foregroundStyle(Neon.gradient))
             .font(.system(size: 38, weight: .semibold))
             .tracking(-1.4)
             .lineLimit(1)
             .minimumScaleFactor(0.7)
             .frame(height: Self.headerHeight - 12, alignment: .center)
             .padding(.leading, 4)
-            .accessibilityLabel("FoldRemote")
+            .accessibilityLabel("Flydeck")
             .accessibilityAddTraits(.isHeader)
     }
 
@@ -375,7 +375,7 @@ struct SettingsView: View {
                 } header: {
                     Text("Connection")
                 } footer: {
-                    Text("Opens the Mac you used last. Siri can do it too: \"Connect to my Mac with FoldRemote\".")
+                    Text("Opens the Mac you used last. Siri can do it too: \"Connect to my Mac with Flydeck\".")
                 }
                 .listRowBackground(Neon.panelRaised)
                 Section("Layout") {
@@ -393,7 +393,7 @@ struct SettingsView: View {
                 } header: {
                     Text("Privacy")
                 } footer: {
-                    Text("FoldRemote has no account, no analytics and no servers. It talks only to your Mac.")
+                    Text("Flydeck has no account, no analytics and no servers. It talks only to your Mac.")
                 }
                 .listRowBackground(Neon.panelRaised)
                 AboutSection()

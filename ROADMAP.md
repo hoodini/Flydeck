@@ -2,7 +2,7 @@
 
 **Now, 1.0:** everything works with the Screen Sharing built into macOS.
 
-**Next, 2.0: an optional helper app for the Mac.** FoldRemote will keep working without it. The helper is meant to add:
+**Next, 2.0: an optional helper app for the Mac.** Flydeck will keep working without it. The helper is meant to add:
 
 - smoother video with less delay (first step: a small experiment that measures the difference)
 - sound from the Mac

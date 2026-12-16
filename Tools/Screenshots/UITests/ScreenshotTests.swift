@@ -26,6 +26,7 @@ final class ScreenshotTests: XCTestCase {
     func testScenes() throws {
         sleep(3)
         save("home")
+        if environment["SHOT_ONLY"] == "home" { return }
 
         app.buttons["Connect to Studio Mac"].tap()
         let keyboard = app.buttons["Mac keyboard"]

@@ -1,4 +1,4 @@
-name: FoldRemote
+name: Flydeck
 options:
   bundleIdPrefix: ai.yuv
   deploymentTarget:
@@ -10,27 +10,27 @@ packages:
     # The exact version this app was tested with.
     revision: 090b96eddeee183e9fec293c5cd881d302a4349d
 targets:
-  FoldRemote:
+  Flydeck:
     type: application
     platform: iOS
     sources:
-      - FoldRemote
+      - Flydeck
     dependencies:
       - package: RoyalVNCKit
         product: RoyalVNCKit
         # RoyalVNCKit is a dynamic library: without this the app builds but crashes at launch on a phone.
         embed: true
     info:
-      path: FoldRemote/Info.plist
+      path: Flydeck/Info.plist
       properties:
-        CFBundleDisplayName: FoldRemote
+        CFBundleDisplayName: Flydeck
         CFBundleShortVersionString: "1.0.0"
         CFBundleVersion: "1"
         UILaunchScreen: {}
-        NSLocalNetworkUsageDescription: FoldRemote connects to your Mac over your local network or your private VPN to show its screen and send your input.
+        NSLocalNetworkUsageDescription: Flydeck connects to your Mac over your local network or your private VPN to show its screen and send your input.
         NSBonjourServices:
           - _rfb._tcp
-        NSFaceIDUsageDescription: FoldRemote uses Face ID to protect your saved Macs and to confirm before typing your Mac password.
+        NSFaceIDUsageDescription: Flydeck uses Face ID to protect your saved Macs and to confirm before typing your Mac password.
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationPortraitUpsideDown
@@ -47,7 +47,7 @@ targets:
       base:
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1,2"
-        PRODUCT_BUNDLE_IDENTIFIER: ai.yuv.foldremote
+        PRODUCT_BUNDLE_IDENTIFIER: ai.yuv.flydeck
         # FOLD_APIS turns on the iPhone Duo hinge / reserved-region code in
         # Layout/FoldPosture.swift. If that file does not compile against your
         # SDK, remove FOLD_APIS here: the app still builds and uses a 50/50 split.
@@ -55,25 +55,25 @@ targets:
         CODE_SIGN_STYLE: Automatic
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
   # Takes the pictures for the App Store and the README. See Tools/Screenshots/README.md.
-  FoldRemoteScreenshots:
+  FlydeckScreenshots:
     type: bundle.ui-testing
     platform: iOS
     sources:
       - Tools/Screenshots/UITests
     dependencies:
-      - target: FoldRemote
+      - target: Flydeck
     settings:
       base:
         SWIFT_VERSION: "5.0"
         GENERATE_INFOPLIST_FILE: YES
         TARGETED_DEVICE_FAMILY: "1,2"
-  FoldRemoteTests:
+  FlydeckTests:
     type: bundle.unit-test
     platform: iOS
     sources:
-      - FoldRemoteTests
+      - FlydeckTests
     dependencies:
-      - target: FoldRemote
+      - target: Flydeck
       # KeysymTests uses VNCKeyCode directly. The host app already carries the library.
       - package: RoyalVNCKit
         product: RoyalVNCKit
@@ -83,19 +83,19 @@ targets:
         SWIFT_VERSION: "5.0"
         GENERATE_INFOPLIST_FILE: YES
 schemes:
-  FoldRemote:
+  Flydeck:
     build:
       targets:
-        FoldRemote: all
-        FoldRemoteTests: [test]
+        Flydeck: all
+        FlydeckTests: [test]
     test:
       targets:
-        - FoldRemoteTests
+        - FlydeckTests
   Screenshots:
     build:
       targets:
-        FoldRemote: all
-        FoldRemoteScreenshots: [test]
+        Flydeck: all
+        FlydeckScreenshots: [test]
     test:
       targets:
-        - FoldRemoteScreenshots
+        - FlydeckScreenshots

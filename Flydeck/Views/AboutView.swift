@@ -2,7 +2,7 @@ import SwiftUI
 
 /// Links the App Store asks for, and the licences of the code inside the app.
 struct AboutSection: View {
-    private static let repository = "https://github.com/hoodini/FoldRemote"
+    private static let repository = "https://github.com/hoodini/Flydeck"
 
     private var version: String {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
@@ -14,6 +14,7 @@ struct AboutSection: View {
             link("Privacy policy", "\(Self.repository)/blob/main/PRIVACY.md")
             link("Source code", Self.repository)
             NavigationLink("Third-party licences") { ThirdPartyNoticesView() }
+            link("Made by YUV.AI", "https://yuv.ai")
             LabeledContent("Version", value: version)
         } header: {
             Text("About")

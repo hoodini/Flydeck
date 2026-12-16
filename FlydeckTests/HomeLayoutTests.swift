@@ -1,5 +1,5 @@
 import XCTest
-@testable import FoldRemote
+@testable import Flydeck
 
 final class HomeLayoutTests: XCTestCase {
     func testPanesStayOffTheFold() throws {

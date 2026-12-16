@@ -62,7 +62,7 @@ final class MacStore: ObservableObject {
 
 /// Minimal Keychain wrapper. Passwords stay on this device only (no iCloud sync).
 enum KeychainStore {
-    private static let service = "ai.yuv.foldremote.mac-password"
+    private static let service = "ai.yuv.flydeck.mac-password"
 
     private static func baseQuery(for id: UUID) -> [String: Any] {
         [

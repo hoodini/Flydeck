@@ -1,6 +1,6 @@
 import XCTest
 import RoyalVNCKit
-@testable import FoldRemote
+@testable import Flydeck
 
 final class KeysymTests: XCTestCase {
     func testAsciiUsesItsOwnCode() {

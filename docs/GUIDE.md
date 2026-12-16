@@ -1,4 +1,4 @@
-# FoldRemote guide
+# Flydeck guide
 
 - [Prepare the Mac](#prepare-the-mac)
 - [Connect](#connect)
@@ -30,7 +30,7 @@ Nothing else is needed. A sleeping Mac does not answer, so for long sessions kee
    The short user name is the name of your home folder.
 4. Tap **Save**, then **Connect**.
 
-Say "Connect to my Mac with FoldRemote" to Siri to open the Mac you used last.
+Say "Connect to my Mac with Flydeck" to Siri to open the Mac you used last.
 
 ## Trackpad
 
@@ -105,7 +105,7 @@ Never open port 5900 on your router: anyone on the internet could then try to ge
 travel in the open.
 
 Use a VPN. With Tailscale, for example: install it on the Mac and on the iPhone, sign in to both with the same account,
-and add the Mac in FoldRemote with the address Tailscale gives it.
+and add the Mac in Flydeck with the address Tailscale gives it.
 
 ## Settings
 
@@ -126,7 +126,7 @@ and add the Mac in FoldRemote with the address Tailscale gives it.
 | You see | Try |
 |---|---|
 | The Mac refused the login | Check the user name and password, and that this user is allowed under Screen Sharing. |
-| The Mac is not in the list | Same Wi-Fi? Screen Sharing on? Then iPhone Settings > Privacy & Security > Local Network > FoldRemote. Guest networks often block this. |
+| The Mac is not in the list | Same Wi-Fi? Screen Sharing on? Then iPhone Settings > Privacy & Security > Local Network > Flydeck. Guest networks often block this. |
 | It worked and now it does not | The Mac may be asleep or may have a new address. |
 | The picture is slow | Move closer to the router. A cable from the Mac to the router helps. |
 | No sound | Screen Sharing in this version carries only picture, keys and pointer. See the [roadmap](../ROADMAP.md). |

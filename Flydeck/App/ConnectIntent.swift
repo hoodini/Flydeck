@@ -21,7 +21,7 @@ struct ConnectIntent: AppIntent {
     }
 }
 
-struct FoldRemoteShortcuts: AppShortcutsProvider {
+struct FlydeckShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(intent: ConnectIntent(),
                     phrases: ["Connect to my Mac with \(.applicationName)", "Open my Mac in \(.applicationName)"],

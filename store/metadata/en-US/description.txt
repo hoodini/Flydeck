@@ -1,6 +1,6 @@
 See your Mac's screen on your iPhone or iPad and control it with a real trackpad and a Mac keyboard.
 
-Nothing to install on the Mac: FoldRemote uses the Screen Sharing built into macOS.
+Nothing to install on the Mac: Flydeck uses the Screen Sharing built into macOS.
 
 - Trackpad with scrolling, dragging and Mac gestures
 - Mac keyboard with Command, Option, Control, arrows and one-touch shortcuts

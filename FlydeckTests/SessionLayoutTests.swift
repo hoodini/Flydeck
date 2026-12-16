@@ -1,5 +1,5 @@
 import XCTest
-@testable import FoldRemote
+@testable import Flydeck
 
 /// The promises of the session screen, checked for every pose and several devices.
 final class SessionLayoutTests: XCTestCase {

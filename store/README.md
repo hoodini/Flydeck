@@ -10,4 +10,4 @@ Texts are in `metadata`, pictures in `screenshots` (exact App Store sizes, no al
 
 ## Notes for App Review
 
-FoldRemote is a generic mirror of a Mac the user owns, over macOS Screen Sharing. There is no account, store or cloud service. To test: on a Mac, turn on System Settings > General > Sharing > Screen Sharing, join the same Wi-Fi, add the Mac in the app and sign in with a macOS account of that Mac.
+Flydeck is a generic mirror of a Mac the user owns, over macOS Screen Sharing. There is no account, store or cloud service. To test: on a Mac, turn on System Settings > General > Sharing > Screen Sharing, join the same Wi-Fi, add the Mac in the app and sign in with a macOS account of that Mac.

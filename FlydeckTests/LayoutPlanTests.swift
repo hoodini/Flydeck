@@ -1,5 +1,5 @@
 import XCTest
-@testable import FoldRemote
+@testable import Flydeck
 
 final class LayoutPlanTests: XCTestCase {
     private let macAspect: CGFloat = 16.0 / 10.0
