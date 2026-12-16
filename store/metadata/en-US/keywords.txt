@@ -1,0 +1,1 @@
+sharing,vnc,desktop,keyboard,mouse,control,touchpad,pointer,shortcuts,dictation,wifi

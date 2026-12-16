@@ -1,0 +1,48 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1440px;height:932px;overflow:hidden;font:500 15px -apple-system,system-ui;color:#fff;position:relative;background:#08080C url(wallpaper.jpg) center/cover}
+.bar{height:34px;background:rgba(8,8,20,.42);display:flex;align-items:center;gap:24px;padding:0 20px;font-size:16px}
+.bar b{font-weight:700}.bar i{width:15px;height:15px;border-radius:5px;background:linear-gradient(135deg,#17BCCF,#7A6BFF)}.bar span:last-child{margin-left:auto}
+.win{position:absolute;border-radius:16px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,20,.55),0 0 0 1px rgba(255,255,255,.12)}
+.top{height:46px;display:flex;align-items:center;gap:9px;padding:0 18px;font-size:16px;font-weight:600}
+.top u{width:14px;height:14px;border-radius:50%;background:rgba(255,255,255,.28)}.top em{font-style:normal;margin:0 auto;padding-right:60px;opacity:.75}
+.code{left:56px;top:78px;width:700px;height:664px;background:#12121A}
+.code pre{font:500 20px/1.62 ui-monospace,Menlo,monospace;padding:16px 26px;color:#D8D8E6}
+.k{color:#9C90FF}.s{color:#5DE1EE}.c{color:#74748A}.n{color:#fff}
+.page{left:800px;top:128px;width:584px;height:524px;background:#fff;color:#0E0E14}
+.page .top{background:#F3F3F7}.page .top u{background:#C9C9D6}
+.hero{height:262px;margin:18px;border-radius:14px;background:url(wallpaper.jpg) 70% 60%/190%;display:flex;align-items:flex-end;padding:22px}
+.hero h1{font-size:46px;line-height:1;letter-spacing:-.04em;font-weight:650;color:#fff}
+.row{display:flex;gap:14px;margin:0 18px}.row div{flex:1;height:176px;border-radius:14px;background:#F3F3F7;padding:18px;font-size:17px;font-weight:600}
+.row div:before{content:"";display:block;height:84px;border-radius:10px;margin-bottom:16px;background:linear-gradient(135deg,var(--a),var(--b))}
+.dock{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:14px;padding:12px 16px;border-radius:28px;background:rgba(255,255,255,.2);box-shadow:0 0 0 1px rgba(255,255,255,.2)}
+.dock svg{width:66px;height:66px;border-radius:17px;display:block;padding:16px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<div class="bar"><i></i><b>Editor</b><span>File</span><span>Edit</span><span>View</span><span>Window</span><span>Help</span><span>9:41</span></div>
+<div class="win code"><div class="top"><u></u><u></u><u></u><em>Aurora.swift</em></div><pre><span class="c">// A calm page that follows the light.</span>
+<span class="k">struct</span> <span class="n">Aurora</span>: View {
+  <span class="k">@State private var</span> hour = <span class="s">9</span>
+
+  <span class="k">var</span> body: <span class="k">some</span> View {
+    ZStack {
+      Ribbon(from: .cyan, to: .violet)
+        .opacity(hour &lt; <span class="s">18</span> ? <span class="s">0.8</span> : <span class="s">1</span>)
+      Text(<span class="s">"Good morning"</span>)
+        .font(.largeTitle)
+    }
+    .onAppear(perform: breathe)
+  }
+
+  <span class="k">func</span> breathe() {
+    withAnimation(.smooth) { hour += <span class="s">1</span> }
+  }
+}</pre></div>
+<div class="win page"><div class="top"><u></u><u></u><u></u><em>Aurora</em></div><div class="hero"><h1>Good<br>morning</h1></div>
+<div class="row"><div style="--a:#17BCCF;--b:#4645AA">Sunrise</div><div style="--a:#7A6BFF;--b:#4645AA">Focus</div><div style="--a:#2A2A58;--b:#17BCCF">Evening</div></div></div>
+<div class="dock" id="d"></div>
+<script>
+const g=["M4 6h16v12H4zM4 10h16","M4 5h16v11H9l-5 4z","M12 3a9 9 0 100 18 9 9 0 000-18M3 12h18","M9 18V5l11-2v13M6 21a3 3 0 100-6 3 3 0 000 6M17 19a3 3 0 100-6 3 3 0 000 6","M4 4h16v16H4zM4 15l5-5 4 4 3-3 4 4","M5 20V10M12 20V4M19 20v-7","M4 18l8-13 8 13zM9 13h6","M12 8a4 4 0 100 8 4 4 0 000-8M12 2v3M12 19v3M2 12h3M19 12h3"];
+const c=["#17BCCF,#4645AA","#7A6BFF,#4645AA","#5DE1EE,#17BCCF","#4645AA,#2A2A58","#7A6BFF,#17BCCF","#2A2A58,#7A6BFF","#17BCCF,#2A2A58","#44444F,#1D1D26"];
+d.innerHTML=g.map((p,i)=>`<svg viewBox="0 0 24 24" style="background:linear-gradient(145deg,${c[i]})"><path d="${p}"/></svg>`).join("");
+</script>

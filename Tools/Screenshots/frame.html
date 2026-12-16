@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Assistant:wght@600;700&display=block">
+<style>
+*{box-sizing:border-box;margin:0}html,body{height:100%;overflow:hidden}
+body{background:#08080C;color:#fff;font-family:"Inter Tight";--u:calc(min(100vw,100vh)/100)}
+body.he{font-family:Assistant;direction:rtl}
+.bg{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(8,8,12,.5),rgba(8,8,12,.12) 45%,rgba(8,8,12,.55)),url(wallpaper.jpg) 34% 50%/cover}
+h1{position:absolute;left:6vw;right:6vw;text-align:center;font-weight:600;letter-spacing:-.045em;line-height:1;text-wrap:balance}
+.he h1{letter-spacing:-.02em;font-weight:700;line-height:1.06}
+h1 b{font-weight:inherit;background:linear-gradient(90deg,#2FD9EA,#9C90FF);-webkit-background-clip:text;color:transparent;padding:0 .05em;white-space:nowrap}
+.dev{position:absolute;left:50%;transform:translateX(-50%);background:#050508;box-shadow:0 0 0 calc(var(--u)*.22) #4A4A66,0 0 calc(var(--u)*16) rgba(90,80,255,.55),0 calc(var(--u)*4) calc(var(--u)*10) rgba(0,0,0,.6)}
+.dev img{display:block;width:100%;height:100%}
+</style>
+<div class="bg"></div><h1 id="t"></h1><div class="dev" id="d"><img id="i"></div>
+<script>{
+const q=new URLSearchParams(location.search),g=k=>q.get(k);
+if(g("lang")=="he")document.body.className="he";
+t.innerHTML=g("title").replace(/\*(.+?)\*/g,"<b>$1</b>");
+const W=innerWidth,H=innerHeight,r=+g("ratio"),start=+g("top"),land=W>H;
+t.style.fontSize=(land?H*.088:Math.min(W*.112,H*.066))+"px";t.style.top=(land?H*.055:H*.05)+"px";
+// The device fills the room under the headline, whole: nothing of the app is cut.
+const y=H*start,room=H*.965-y,pad=Math.min(W,H)*.017;
+let h=room,w=(h-2*pad)*r+2*pad;if(w>W*.9){w=W*.9;h=(w-2*pad)/r+2*pad}
+Object.assign(d.style,{width:w+"px",height:h+"px",top:y+(room-h)/2+"px",padding:pad+"px",borderRadius:g("radius")*Math.min(w,h)+"px"});
+// A headline never touches the device: it gets smaller until there is air under it.
+const face=getComputedStyle(t).fontFamily,air=H*.022,limit=d.offsetTop-air;
+Promise.all([document.fonts.load("600 40px "+face,t.textContent),document.fonts.load("700 40px "+face,t.textContent)]).then(()=>{
+let size=parseFloat(t.style.fontSize);while(t.offsetTop+t.offsetHeight>limit&&size>20)t.style.fontSize=(size-=2)+"px";
+});
+i.style.borderRadius=Math.max(0,g("radius")*Math.min(w,h)-pad)+"px";i.src="raw/"+g("shot")+".png";
+}</script>

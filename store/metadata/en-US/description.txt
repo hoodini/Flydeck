@@ -1,0 +1,16 @@
+See your Mac's screen on your iPhone or iPad and control it with a real trackpad and a Mac keyboard.
+
+Nothing to install on the Mac: FoldRemote uses the Screen Sharing built into macOS.
+
+- Trackpad with scrolling, dragging and Mac gestures
+- Mac keyboard with Command, Option, Control, arrows and one-touch shortcuts
+- Zoom that follows the pointer
+- Write or dictate text in any language
+- Use it as a keyboard and trackpad only, without the picture
+- Layouts for every pose of iPhone Duo
+- Connect with Siri and Shortcuts
+- Optional Face ID lock
+
+No account, no ads, no analytics. Your Mac password stays in your device's Keychain.
+
+You need a Mac with Screen Sharing on, on the same Wi-Fi or on your own VPN. The sign-in is protected, but the picture and keys are not encrypted by Screen Sharing, so use a network you trust. Sound from the Mac is not supported.
